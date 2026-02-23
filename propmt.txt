@@ -1,0 +1,2 @@
+I copy paste the code from a colab jupyter notebook. And I want to do the fine tuning here, since I have 2 A100 GPUs with 80- GB of VRAM each. I want to fine
+▌tune Qwen2.5 14B and the dataset is dataset/aprocsa1944a-random.jsonl

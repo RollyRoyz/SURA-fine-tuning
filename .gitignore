@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Unsloth compiled cache
+unsloth_compiled_cache/
+
+# Model adapters and checkpoints (large — use HF Hub or Git LFS instead)
+outputs/qwen2p5-14b-*/
+
+# Training logs and PID files
+outputs/*.log
+outputs/*.pid
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Keep result files (wer_scores*.json, compare_models*) — do NOT ignore outputs/*.json or outputs/*.csv

@@ -1,0 +1,13 @@
+{
+  "paths": {
+    "gt": "/data1/asemsaya/new-attempt/aprocsa1944a GT2.txt",
+    "asr": "/data1/asemsaya/new-attempt/aprocsa1944a ASR.txt",
+    "random": "/data1/asemsaya/new-attempt/outputs/qwen2p5-14b-random/aprocsa1944a_ASR_response_4k.txt",
+    "exhausive": "/data1/asemsaya/new-attempt/outputs/qwen2p5-14b-exhausive-small-v3/aprocsa1944a ASR_response.txt"
+  },
+  "wer": {
+    "asr": 31.185,
+    "random": 27.713,
+    "exhausive": 92.176
+  }
+}
